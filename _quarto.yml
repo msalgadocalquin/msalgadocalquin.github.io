@@ -1,20 +1,26 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - images/
+    - modelos/
 
 website:
-  title: "Michelle Salgado"
+  title: ""
   description: "Arqueología, patrimonio cultural y humanidades digitales"
   navbar:
+    logo: images/logo_data_arqueologa.png
+    logo-alt: "Logo de Michelle Salgado"
+    logo-href: index.qmd
     left:
       - href: index.qmd
-        text: Inicio
+        text: Home
       - href: about.qmd
-        text: Sobre mí
+        text: About me
       - href: proyectos.qmd
-        text: Proyectos
+        text: Projects
       - href: publicaciones.qmd
-        text: Publicaciones
+        text: Academic publications
     right:
       - icon: github
         href: https://github.com/msalgadocalquin
