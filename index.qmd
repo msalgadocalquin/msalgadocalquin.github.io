@@ -4,9 +4,9 @@ page-layout: full
 ---
 
 ::: {.hero}
-# Michelle Salgado
+# Michelle Salgado-Calquín
 
-[Arqueóloga · Patrimonio cultural · Humanidades digitales]{.bajada}
+[Archaeology · Digital Humanities · Animal Studies]{.bajada}
 
 Trabajo en la investigación, documentación y puesta en valor del patrimonio
 arqueológico en Chile, cruzando museografía crítica, arqueología pública y
